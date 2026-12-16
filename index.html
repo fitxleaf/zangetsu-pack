@@ -97,11 +97,26 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 18px 20px;
+      margin-bottom: 16px;
     }
+    .steps:last-of-type { margin-bottom: 0; }
     .steps h2 { font-size: 1.05rem; margin-bottom: 10px; color: #e2e8f0; }
     .steps ol { padding-left: 20px; color: var(--muted); font-size: 0.92rem; }
-    .steps li { margin-bottom: 8px; }
+    .steps li { margin-bottom: 10px; }
     .steps strong { color: var(--text); }
+    .steps code {
+      background: rgba(51, 65, 85, 0.7);
+      color: #e2e8f0;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.85em;
+    }
+    .tip {
+      display: block;
+      margin-top: 4px;
+      font-size: 0.84rem;
+      color: #93c5fd;
+    }
     .note {
       margin-top: 14px;
       font-size: 0.82rem;
@@ -131,11 +146,27 @@
     </div>
 
     <section class="steps">
-      <h2>Cara Pasang (3 Langkah Mudah)</h2>
+      <h2>Panduan Telefon Android (Langkah Demi Langkah)</h2>
       <ol>
-        <li><strong>Pasang APK:</strong> Pilih butang <strong>1A</strong> (Telefon) atau <strong>1B</strong> (Android TV) dan pasang aplikasi. Jika diminta, benarkan <em>Install unknown apps</em>.</li>
-        <li><strong>Muat Turun Backup:</strong> Tekan butang hijau <strong>2</strong> untuk simpan fail <code>zangetsu-backup.json</code> ke folder <em>Downloads</em>.</li>
-        <li><strong>Restore dalam Zangetsu:</strong> Buka Zangetsu → <strong>Settings</strong> → <strong>Backup &amp; Restore</strong> → <strong>Restore Backup</strong> → pilih fail <code>zangetsu-backup.json</code>. Siap!</li>
+        <li><strong>Muat Turun App:</strong> Tekan butang biru <strong>1A. APK Telefon Android</strong> di atas. Jika keluar amaran fail berbahaya, tekan <strong>Download anyway</strong>.</li>
+        <li><strong>Pasang App:</strong> Buka fail <code>.apk</code> yang baru dimuat turun.
+          <span class="tip">Jika keluar amaran keselamatan: tekan <strong>Settings</strong> → aktifkan <strong>Allow from this source</strong> → tekan <strong>Back</strong> → tekan <strong>Install</strong>.</span>
+        </li>
+        <li><strong>Muat Turun Konfigurasi:</strong> Kembali ke halaman ini dan tekan butang hijau <strong>2. Muat Turun Fail Backup</strong>. Fail <code>zangetsu-backup.json</code> akan masuk ke folder <strong>Downloads</strong>.</li>
+        <li><strong>Masukkan Sumber (Restore):</strong> Buka app <strong>Zangetsu</strong> → tekan <strong>Settings</strong> → <strong>Backup &amp; Restore</strong> → <strong>Restore Backup</strong> → pilih fail <code>zangetsu-backup.json</code> dalam folder <strong>Downloads</strong>. Siap untuk menonton!</li>
+      </ol>
+    </section>
+
+    <section class="steps">
+      <h2>Panduan Android TV / Google TV (Langkah Demi Langkah)</h2>
+      <ol>
+        <li><strong>Sediakan Downloader:</strong> Di TV, buka <strong>Google Play Store</strong> dan pasang aplikasi <strong>Downloader</strong> (ikon oren oleh <em>AFTVnews</em>).</li>
+        <li><strong>Buka Halaman Ini di TV:</strong> Buka aplikasi <strong>Downloader</strong> → masukkan kod/URL halaman ini → tekan <strong>Go</strong>.</li>
+        <li><strong>Pasang Zangetsu TV:</strong> Tekan butang <strong>1B. APK Android TV</strong> → tunggu muat turun selesai → tekan <strong>Install</strong>.
+          <span class="tip">Jika disekat buat kali pertama: tekan <strong>Settings</strong> → hidupkan suis untuk <strong>Downloader</strong> → tekan <strong>Back</strong> → tekan <strong>Install</strong>.</span>
+        </li>
+        <li><strong>Muat Turun Konfigurasi:</strong> Tekan butang hijau <strong>2. Muat Turun Fail Backup</strong>. Apabila siap, tekan <strong>Done</strong>.</li>
+        <li><strong>Masukkan Sumber (Restore):</strong> Buka app <strong>Zangetsu</strong> di TV → <strong>Settings</strong> → <strong>Backup &amp; Restore</strong> → <strong>Restore Backup</strong> → buka folder <strong>Downloads</strong> (atau <strong>Downloader</strong>) → pilih <code>zangetsu-backup.json</code>. Siap!</li>
       </ol>
       <p class="note">Nota: Aplikasi ini menggunakan rilis rasmi Spyou/Zangetsu dan akan kemas kini sumber secara automatik daripada repo terkurasi.</p>
     </section>
