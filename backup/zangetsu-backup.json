@@ -1,0 +1,87 @@
+{
+  "app": "zangetsu",
+  "version": 1,
+  "createdAt": "2026-12-16T01:15:00.000Z",
+  "bundles": {
+    "sources": {
+      "jsRepoUrls": [
+        "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json"
+      ],
+      "csRepoUrls": [
+        "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+      ],
+      "csPlugins": [
+        {
+          "internalName": "StreamPlay",
+          "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+        },
+        {
+          "internalName": "SuperStream",
+          "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+        },
+        {
+          "internalName": "MovieBoxProvider",
+          "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+        },
+        {
+          "internalName": "AnimePahe",
+          "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+        },
+        {
+          "internalName": "Anichi",
+          "repoUrl": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+        }
+      ],
+      "providers": [
+        {
+          "name": "fourkhdhub",
+          "url": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/fourkhdhub.js",
+          "originRepoUrl": "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
+          "displayName": "4K HDHub",
+          "version": "1.0.8",
+          "logoUrl": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/fourkhdhub.png"
+        },
+        {
+          "name": "uhdmovies",
+          "url": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/uhdmovies.js",
+          "originRepoUrl": "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
+          "displayName": "UHD Movies",
+          "version": "1.0.4",
+          "logoUrl": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/uhdmovies.png"
+        },
+        {
+          "name": "hdhub4u",
+          "url": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hdhub4u.js",
+          "originRepoUrl": "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
+          "displayName": "HDHub4u",
+          "version": "1.2.5",
+          "logoUrl": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hdhub4u.png"
+        },
+        {
+          "name": "hianime",
+          "url": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hianime.js",
+          "originRepoUrl": "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
+          "displayName": "HiAnime",
+          "version": "1.2.2",
+          "logoUrl": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hianime.png"
+        },
+        {
+          "name": "anikoto",
+          "url": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/anikoto.js",
+          "originRepoUrl": "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
+          "displayName": "AniKoto",
+          "version": "1.0.9",
+          "logoUrl": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/anikoto.png"
+        },
+        {
+          "name": "kartoons",
+          "url": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/kartoons.js",
+          "originRepoUrl": "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
+          "displayName": "Kartoons",
+          "version": "1.0.7",
+          "logoUrl": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/kartoons.png"
+        }
+      ]
+    }
+  }
+}

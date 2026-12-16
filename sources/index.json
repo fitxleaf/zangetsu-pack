@@ -1,0 +1,66 @@
+{
+  "name": "Zangetsu Curated Pack",
+  "description": "Senarai sumber filem, siri dan anime pilihan yang ditapis untuk keluarga & rakan.",
+  "sources": [
+    {
+      "id": "fourkhdhub",
+      "name": "4K HDHub",
+      "version": "1.0.8",
+      "type": "movie",
+      "lang": "en",
+      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/fourkhdhub.js",
+      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/fourkhdhub.png",
+      "nsfw": false
+    },
+    {
+      "id": "uhdmovies",
+      "name": "UHD Movies",
+      "version": "1.0.4",
+      "type": "movie",
+      "lang": "en",
+      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/uhdmovies.js",
+      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/uhdmovies.png",
+      "nsfw": false
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "version": "1.2.5",
+      "type": "movie",
+      "lang": "en",
+      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hdhub4u.js",
+      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hdhub4u.png",
+      "nsfw": false
+    },
+    {
+      "id": "hianime",
+      "name": "HiAnime",
+      "version": "1.2.2",
+      "type": "anime",
+      "lang": "en",
+      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hianime.js",
+      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hianime.png",
+      "nsfw": false
+    },
+    {
+      "id": "anikoto",
+      "name": "AniKoto",
+      "version": "1.0.9",
+      "type": "anime",
+      "lang": "en",
+      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/anikoto.js",
+      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/anikoto.png",
+      "nsfw": false
+    },
+    {
+      "id": "kartoons",
+      "name": "Kartoons",
+      "version": "1.0.7",
+      "type": "anime",
+      "lang": "en",
+      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/kartoons.js",
+      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/kartoons.png",
+      "nsfw": false
+    }
+  ]
+}
