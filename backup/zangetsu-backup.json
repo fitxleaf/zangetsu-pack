@@ -1,7 +1,7 @@
 {
     "app":  "zangetsu",
     "version":  1,
-    "createdAt":  "2026-12-16T03:15:17.724Z",
+    "createdAt":  "2026-12-16T03:37:50.850Z",
     "bundles":  {
                     "sources":  {
                                     "jsRepoUrls":  [
@@ -20,35 +20,7 @@
                                                           "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "internalName":  "Anikage",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "AniKoto",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
                                                           "internalName":  "AnimePahe",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "Animexin",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "Kickassanime",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "StreamPlay",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "Toonstream",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "SuperStream",
                                                           "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
@@ -60,19 +32,11 @@
                                                           "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "internalName":  "DudeFilms",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
-                                                      },
-                                                      {
                                                           "internalName":  "Goojara",
                                                           "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
                                                           "internalName":  "Watch32",
-                                                          "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json"
-                                                      },
-                                                      {
-                                                          "internalName":  "AnimeSuge",
                                                           "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json"
                                                       }
                                                   ],
@@ -86,13 +50,10 @@
                                                           "https://github.com/keiyoushi/extensions/raw/repo/index.pb"
                                                       ],
                                     "mihonPkgs":  [
-                                                      "eu.kanade.tachiyomi.extension.all.mangadex",
-                                                      "eu.kanade.tachiyomi.extension.all.mangafire",
-                                                      "eu.kanade.tachiyomi.extension.all.mangaplus",
-                                                      "eu.kanade.tachiyomi.extension.all.mangapluscreators",
+                                                      "eu.kanade.tachiyomi.extension.en.weebcentral",
                                                       "eu.kanade.tachiyomi.extension.en.asurascans",
-                                                      "eu.kanade.tachiyomi.extension.en.tcbscans",
-                                                      "eu.kanade.tachiyomi.extension.en.weebcentral"
+                                                      "eu.kanade.tachiyomi.extension.all.mangadex",
+                                                      "eu.kanade.tachiyomi.extension.all.mangafire"
                                                   ],
                                     "lnreaderRepoUrls":  [
                                                              "https://raw.githubusercontent.com/LNReader/lnreader-plugins/plugins/v3.0.0/.dist/plugins.min.json"
@@ -130,33 +91,6 @@
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/index.json",
                                                           "displayName":  "AniChan",
                                                           "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anichan.to"
-                                                      },
-                                                      {
-                                                          "name":  "tmdb-pencari",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/tmdb-pencari.js",
-                                                          "version":  "1.0.0",
-                                                          "enabled":  true,
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/index.json",
-                                                          "displayName":  "TMDB + PencariMovie",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=pencarimovie.com"
-                                                      },
-                                                      {
-                                                          "name":  "anikage",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/anikage.js",
-                                                          "version":  "1.0.6",
-                                                          "enabled":  true,
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/index.json",
-                                                          "displayName":  "Anikage",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/anikage.png"
-                                                      },
-                                                      {
-                                                          "name":  "thepiratebay",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/thepiratebay.js",
-                                                          "version":  "1.0.1",
-                                                          "enabled":  true,
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/index.json",
-                                                          "displayName":  "ThePirateBay",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/thepiratebay.png"
                                                       },
                                                       {
                                                           "name":  "anikoto",
@@ -199,36 +133,12 @@
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hianime.png"
                                                       },
                                                       {
-                                                          "name":  "kartoons",
-                                                          "url":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/kartoons.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Kartoons",
-                                                          "version":  "1.0.7",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/kartoons.png"
-                                                      },
-                                                      {
                                                           "name":  "animesuge",
                                                           "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animesuge.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
                                                           "displayName":  "AnimeSuge",
                                                           "version":  "1.0.3",
                                                           "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animesuge.cz"
-                                                      },
-                                                      {
-                                                          "name":  "animeparadise",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animeparadise.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AnimeParadise",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animeparadise.moe"
-                                                      },
-                                                      {
-                                                          "name":  "anv",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AnV",
-                                                          "version":  "1.0.4",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anv.to"
                                                       },
                                                       {
                                                           "name":  "miruro",
@@ -247,156 +157,12 @@
                                                           "logoUrl":  "https://animekaitv.to/favicon.ico"
                                                       },
                                                       {
-                                                          "name":  "serenity-aniwave",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/serenity-aniwave.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AniWave (Unoriginal)",
-                                                          "version":  "0.2.9",
-                                                          "logoUrl":  "https://animewave.to/favicon.ico"
-                                                      },
-                                                      {
-                                                          "name":  "megaplay",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/megaplay.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "MegaPlay",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
-                                                      },
-                                                      {
-                                                          "name":  "mmani",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/mmani.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "MMani",
-                                                          "version":  "1.0.2",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=mmani.com"
-                                                      },
-                                                      {
-                                                          "name":  "anizone",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anizone.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AniZone",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anizone.to"
-                                                      },
-                                                      {
-                                                          "name":  "zenkaii",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/zenkaii.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Zenkai Player",
-                                                          "version":  "1.4.1",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=zenkaii.pages.dev"
-                                                      },
-                                                      {
-                                                          "name":  "animeonsen",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animeonsen.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AnimeOnsen",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animeonsen.xyz"
-                                                      },
-                                                      {
-                                                          "name":  "animegg",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animegg.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AnimeGG",
-                                                          "version":  "1.0.2",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animegg.org"
-                                                      },
-                                                      {
                                                           "name":  "cinestream",
                                                           "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/cinestream.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
                                                           "displayName":  "CineStream",
                                                           "version":  "1.2.0",
                                                           "logoUrl":  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/master/CineStream/icon.png"
-                                                      },
-                                                      {
-                                                          "name":  "torastream",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/torastream.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "ToraStream",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/torastream.png"
-                                                      },
-                                                      {
-                                                          "name":  "internetarchive",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/internetarchive.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Internet Archive",
-                                                          "version":  "1.0.4",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/internetarchive.png"
-                                                      },
-                                                      {
-                                                          "name":  "filmzie",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/filmzie.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Filmzie",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/filmzie.png"
-                                                      },
-                                                      {
-                                                          "name":  "peertube",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/peertube.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "PeerTube Films",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/peertube.png"
-                                                      },
-                                                      {
-                                                          "name":  "wikimedia",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wikimedia.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Wikimedia Films",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wikimedia.png"
-                                                      },
-                                                      {
-                                                          "name":  "thenkiri",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/thenkiri.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "TheNkiri",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/thenkiri.png"
-                                                      },
-                                                      {
-                                                          "name":  "supercartoons",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/supercartoons.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "SuperCartoons",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/supercartoons.png"
-                                                      },
-                                                      {
-                                                          "name":  "animex",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/animex.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AnimeX",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/animex.png"
-                                                      },
-                                                      {
-                                                          "name":  "artetv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/artetv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "ARTE TV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/artetv.png"
-                                                      },
-                                                      {
-                                                          "name":  "plutotv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/plutotv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Pluto TV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/plutotv.png"
-                                                      },
-                                                      {
-                                                          "name":  "vidfast",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidfast.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "VidFast",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidfast.png"
                                                       },
                                                       {
                                                           "name":  "kisskh",
@@ -407,516 +173,12 @@
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/kisskh.png"
                                                       },
                                                       {
-                                                          "name":  "orphanedfilms",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/orphanedfilms.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Orphaned Films",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/orphanedfilms.png"
-                                                      },
-                                                      {
-                                                          "name":  "toonstream",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/toonstream.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "ToonStream",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/toonstream.png"
-                                                      },
-                                                      {
-                                                          "name":  "classiccartoons",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/classiccartoons.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Classic Cartoons",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/classiccartoons.png"
-                                                      },
-                                                      {
-                                                          "name":  "classictv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/classictv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Classic TV Vault",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/classictv.png"
-                                                      },
-                                                      {
-                                                          "name":  "tgcloud",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/tgcloud.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "TG Cloud",
-                                                          "version":  "2.1.2",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/tgcloud.png"
-                                                      },
-                                                      {
-                                                          "name":  "yts",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/yts.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "YTS",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/yts.png"
-                                                      },
-                                                      {
-                                                          "name":  "archiveanime",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/archiveanime.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Archive Anime",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/archiveanime.png"
-                                                      },
-                                                      {
-                                                          "name":  "vidzee",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidzee.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "VidZee",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidzee.png"
-                                                      },
-                                                      {
-                                                          "name":  "subsplease",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/subsplease.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "SubsPlease",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/subsplease.png"
-                                                      },
-                                                      {
-                                                          "name":  "moviesda",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/moviesda.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "MoviesDa",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/moviesda.png"
-                                                      },
-                                                      {
-                                                          "name":  "odysee",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/odysee.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Odysee",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/odysee.png"
-                                                      },
-                                                      {
-                                                          "name":  "comedytv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/comedytv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Comedy Live TV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/comedytv.png"
-                                                      },
-                                                      {
-                                                          "name":  "anilibria",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/anilibria.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AniLibria",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/anilibria.png"
-                                                      },
-                                                      {
-                                                          "name":  "ted",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/ted.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "TED Talks",
-                                                          "version":  "1.0.2",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/ted.png"
-                                                      },
-                                                      {
-                                                          "name":  "nasa",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/nasa.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "NASA Video Library",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/nasa.png"
-                                                      },
-                                                      {
-                                                          "name":  "nineanime",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/nineanime.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "9Anime",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/nineanime.png"
-                                                      },
-                                                      {
-                                                          "name":  "wcoflix",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wcoflix.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "WcoFlix",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wcoflix.png"
-                                                      },
-                                                      {
-                                                          "name":  "redbulltv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/redbulltv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Red Bull TV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/redbulltv.png"
-                                                      },
-                                                      {
-                                                          "name":  "av1please",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/av1please.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AV1Please",
-                                                          "version":  "1.0.3",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/av1please.png"
-                                                      },
-                                                      {
                                                           "name":  "dramacool",
                                                           "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/dramacool.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
                                                           "displayName":  "Dramacool",
                                                           "version":  "1.0.0",
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/dramacool.png"
-                                                      },
-                                                      {
-                                                          "name":  "moviesjoy",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/moviesjoy.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "MoviesJoy",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/moviesjoy.png"
-                                                      },
-                                                      {
-                                                          "name":  "prelinger",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/prelinger.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Prelinger Archives",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/prelinger.png"
-                                                      },
-                                                      {
-                                                          "name":  "silentfilms",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/silentfilms.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Silent Films",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/silentfilms.png"
-                                                      },
-                                                      {
-                                                          "name":  "myasiantv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/myasiantv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "MyAsianTV",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "animetsu",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/animetsu.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Animetsu",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "gogoanime",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/gogoanime.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "GoGoAnime",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "nhkworld",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/nhkworld.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "NHK World",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "lookmovie2",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/lookmovie2.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "LookMovie2",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "asiancrush",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/asiancrush.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AsianCrush",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/asiancrush.png"
-                                                      },
-                                                      {
-                                                          "name":  "midnightpulp",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/midnightpulp.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Midnight Pulp",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/midnightpulp.png"
-                                                      },
-                                                      {
-                                                          "name":  "screambox",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/screambox.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Screambox",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/screambox.png"
-                                                      },
-                                                      {
-                                                          "name":  "dovechannel",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/dovechannel.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Dove Channel",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/dovechannel.png"
-                                                      },
-                                                      {
-                                                          "name":  "docurama",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/docurama.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Docurama",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/docurama.png"
-                                                      },
-                                                      {
-                                                          "name":  "fandor",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/fandor.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Fandor",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/fandor.png"
-                                                      },
-                                                      {
-                                                          "name":  "einthusan",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/einthusan.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Einthusan",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/einthusan.png"
-                                                      },
-                                                      {
-                                                          "name":  "cineverse",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/cineverse.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Cineverse",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/cineverse.png"
-                                                      },
-                                                      {
-                                                          "name":  "fawesome",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/fawesome.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Fawesome",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/fawesome.png"
-                                                      },
-                                                      {
-                                                          "name":  "fawesomekids",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/fawesomekids.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Fawesome Kids",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/fawesomekids.png"
-                                                      },
-                                                      {
-                                                          "name":  "bobross",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/bobross.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Bob Ross",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/bobross.png"
-                                                      },
-                                                      {
-                                                          "name":  "elrey",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/elrey.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "El Rey",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/elrey.png"
-                                                      },
-                                                      {
-                                                          "name":  "qttv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/qttv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "QTTV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/qttv.png"
-                                                      },
-                                                      {
-                                                          "name":  "xumo",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/xumo.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Xumo Play",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/xumo.png"
-                                                      },
-                                                      {
-                                                          "name":  "rokuchannel",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/rokuchannel.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "The Roku Channel",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/rokuchannel.png"
-                                                      },
-                                                      {
-                                                          "name":  "popcornflix",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/popcornflix.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Popcornflix",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/popcornflix.png"
-                                                      },
-                                                      {
-                                                          "name":  "bilibilitv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/bilibilitv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Bilibili TV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/bilibilitv.png"
-                                                      },
-                                                      {
-                                                          "name":  "rarefilmm",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/rarefilmm.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Rarefilmm",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/rarefilmm.png"
-                                                      },
-                                                      {
-                                                          "name":  "plex",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/plex.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Plex",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/plex.png"
-                                                      },
-                                                      {
-                                                          "name":  "ondemandkorea",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/ondemandkorea.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "OnDemandKorea",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/ondemandkorea.png"
-                                                      },
-                                                      {
-                                                          "name":  "samsungtvplus",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/samsungtvplus.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Samsung TV Plus",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/samsungtvplus.png"
-                                                      },
-                                                      {
-                                                          "name":  "haystacknews",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/haystacknews.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Haystack News",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/haystacknews.png"
-                                                      },
-                                                      {
-                                                          "name":  "localnow",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/localnow.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "LocalNow",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/localnow.png"
-                                                      },
-                                                      {
-                                                          "name":  "runtime",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/runtime.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Runtime",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/runtime.png"
-                                                      },
-                                                      {
-                                                          "name":  "watchfreeplus",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/watchfreeplus.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "VIZIO WatchFree+",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/watchfreeplus.png"
-                                                      },
-                                                      {
-                                                          "name":  "lgchannels",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/lgchannels.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "LG Channels",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/lgchannels.png"
-                                                      },
-                                                      {
-                                                          "name":  "zeam",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/zeam.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Zeam",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/zeam.png"
-                                                      },
-                                                      {
-                                                          "name":  "stirr",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/stirr.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "STIRR",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/stirr.png"
-                                                      },
-                                                      {
-                                                          "name":  "byutv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/byutv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "BYUtv",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/byutv.png"
-                                                      },
-                                                      {
-                                                          "name":  "revry",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/revry.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Revry",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/revry.png"
-                                                      },
-                                                      {
-                                                          "name":  "pbskids",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/pbskids.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "PBS KIDS",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/pbskids.png"
-                                                      },
-                                                      {
-                                                          "name":  "shouttv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/shouttv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Shout! TV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/shouttv.png"
-                                                      },
-                                                      {
-                                                          "name":  "afrolandtv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/afrolandtv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AfroLandTV",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/afrolandtv.png"
-                                                      },
-                                                      {
-                                                          "name":  "toongoggles",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/toongoggles.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Toon Goggles",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/toongoggles.png"
-                                                      },
-                                                      {
-                                                          "name":  "wedotv",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wedotv.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "wedotv",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wedotv.png"
-                                                      },
-                                                      {
-                                                          "name":  "kartoonchannel",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/kartoonchannel.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Kartoon Channel",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/kartoonchannel.png"
                                                       }
                                                   ]
                                 },
