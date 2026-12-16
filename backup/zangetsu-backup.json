@@ -559,14 +559,6 @@
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wcoflix.png"
                                                       },
                                                       {
-                                                          "name":  "hindianime",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/hindianime.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "HindiAnime",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/hindianime.png"
-                                                      },
-                                                      {
                                                           "name":  "redbulltv",
                                                           "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/redbulltv.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
@@ -636,14 +628,6 @@
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
                                                           "displayName":  "Animetsu",
                                                           "version":  "1.0.0",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "multimovies",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/multimovies.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "MultiMovies",
-                                                          "version":  "1.0.1",
                                                           "logoUrl":  ""
                                                       },
                                                       {

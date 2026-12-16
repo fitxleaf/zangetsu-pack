@@ -523,16 +523,6 @@
                         "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wcoflix.png"
                     },
                     {
-                        "id":  "hindianime",
-                        "name":  "HindiAnime",
-                        "version":  "1.0.0",
-                        "type":  "anime",
-                        "lang":  "en",
-                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/hindianime.js",
-                        "nsfw":  false,
-                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/hindianime.png"
-                    },
-                    {
                         "id":  "redbulltv",
                         "name":  "Red Bull TV",
                         "version":  "1.0.0",
@@ -617,15 +607,6 @@
                         "type":  "anime",
                         "lang":  "en",
                         "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/animetsu.js",
-                        "nsfw":  false
-                    },
-                    {
-                        "id":  "multimovies",
-                        "name":  "MultiMovies",
-                        "version":  "1.0.1",
-                        "type":  "movie",
-                        "lang":  "en",
-                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/multimovies.js",
                         "nsfw":  false
                     },
                     {
