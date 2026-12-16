@@ -1,7 +1,7 @@
 {
     "app":  "zangetsu",
     "version":  1,
-    "createdAt":  "2026-12-16T03:06:03.957Z",
+    "createdAt":  "2026-12-16T03:15:17.724Z",
     "bundles":  {
                     "sources":  {
                                     "jsRepoUrls":  [
@@ -16,52 +16,64 @@
                                                    ],
                                     "csPlugins":  [
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "StreamPlay"
+                                                          "internalName":  "Anichi",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "SuperStream"
+                                                          "internalName":  "Anikage",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "MovieBoxProvider"
+                                                          "internalName":  "AniKoto",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "Movies4u"
+                                                          "internalName":  "AnimePahe",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "DudeFilms"
+                                                          "internalName":  "Animexin",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "Goojara"
+                                                          "internalName":  "Kickassanime",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "AnimePahe"
+                                                          "internalName":  "StreamPlay",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "Anichi"
+                                                          "internalName":  "Toonstream",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json",
-                                                          "internalName":  "Kickassanime"
+                                                          "internalName":  "SuperStream",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
-                                                          "internalName":  "Watch32"
+                                                          "internalName":  "MovieBoxProvider",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
-                                                          "internalName":  "AniKoto"
+                                                          "internalName":  "Movies4u",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
                                                       },
                                                       {
-                                                          "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json",
-                                                          "internalName":  "AnimeSuge"
+                                                          "internalName":  "DudeFilms",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+                                                      },
+                                                      {
+                                                          "internalName":  "Goojara",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/repo.json"
+                                                      },
+                                                      {
+                                                          "internalName":  "Watch32",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json"
+                                                      },
+                                                      {
+                                                          "internalName":  "AnimeSuge",
+                                                          "repoUrl":  "https://raw.githubusercontent.com/NivinCNC/CNCVerse-Cloud-Stream-Extension/refs/heads/builds/CNC.json"
                                                       }
                                                   ],
                                     "aniyomiRepoUrls":  [
@@ -74,7 +86,13 @@
                                                           "https://github.com/keiyoushi/extensions/raw/repo/index.pb"
                                                       ],
                                     "mihonPkgs":  [
-
+                                                      "eu.kanade.tachiyomi.extension.all.mangadex",
+                                                      "eu.kanade.tachiyomi.extension.all.mangafire",
+                                                      "eu.kanade.tachiyomi.extension.all.mangaplus",
+                                                      "eu.kanade.tachiyomi.extension.all.mangapluscreators",
+                                                      "eu.kanade.tachiyomi.extension.en.asurascans",
+                                                      "eu.kanade.tachiyomi.extension.en.tcbscans",
+                                                      "eu.kanade.tachiyomi.extension.en.weebcentral"
                                                   ],
                                     "lnreaderRepoUrls":  [
                                                              "https://raw.githubusercontent.com/LNReader/lnreader-plugins/plugins/v3.0.0/.dist/plugins.min.json"
@@ -82,7 +100,64 @@
                                     "lnreaderPkgs":  [
 
                                                      ],
+                                    "mangayomiRepoUrls":  [
+
+                                                          ],
+                                    "mangayomiSourceKeys":  [
+
+                                                            ],
+                                    "nuvioState":  {
+                                                       "globalEnabled":  true,
+                                                       "groupByRepo":  false,
+                                                       "enableInStremioMode":  false,
+                                                       "maxConcurrentPlugins":  3,
+                                                       "repos":  [
+
+                                                                 ],
+                                                       "disabledScrapers":  [
+
+                                                                            ],
+                                                       "settings":  {
+
+                                                                    }
+                                                   },
                                     "providers":  [
+                                                      {
+                                                          "name":  "anichan",
+                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anichan.js",
+                                                          "version":  "1.0.1",
+                                                          "enabled":  true,
+                                                          "originRepoUrl":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/index.json",
+                                                          "displayName":  "AniChan",
+                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anichan.to"
+                                                      },
+                                                      {
+                                                          "name":  "tmdb-pencari",
+                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/tmdb-pencari.js",
+                                                          "version":  "1.0.0",
+                                                          "enabled":  true,
+                                                          "originRepoUrl":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/index.json",
+                                                          "displayName":  "TMDB + PencariMovie",
+                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=pencarimovie.com"
+                                                      },
+                                                      {
+                                                          "name":  "anikage",
+                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/anikage.js",
+                                                          "version":  "1.0.6",
+                                                          "enabled":  true,
+                                                          "originRepoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/index.json",
+                                                          "displayName":  "Anikage",
+                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/anikage.png"
+                                                      },
+                                                      {
+                                                          "name":  "thepiratebay",
+                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/thepiratebay.js",
+                                                          "version":  "1.0.1",
+                                                          "enabled":  true,
+                                                          "originRepoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/index.json",
+                                                          "displayName":  "ThePirateBay",
+                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/thepiratebay.png"
+                                                      },
                                                       {
                                                           "name":  "anikoto",
                                                           "url":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/anikoto.js",
@@ -164,14 +239,6 @@
                                                           "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=miruro.to"
                                                       },
                                                       {
-                                                          "name":  "anichan",
-                                                          "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anichan.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "AniChan",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anichan.to"
-                                                      },
-                                                      {
                                                           "name":  "serenity-animekai",
                                                           "url":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/serenity-animekai.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
@@ -250,14 +317,6 @@
                                                           "displayName":  "ToraStream",
                                                           "version":  "1.0.3",
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/torastream.png"
-                                                      },
-                                                      {
-                                                          "name":  "anikage",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/anikage.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Anikage",
-                                                          "version":  "1.0.6",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/anikage.png"
                                                       },
                                                       {
                                                           "name":  "internetarchive",
@@ -908,6 +967,83 @@
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/kartoonchannel.png"
                                                       }
                                                   ]
-                                }
+                                },
+                    "settings":  {
+                                     "playback_prefs":  {
+                                                            "autoUpdateExtensions":  true,
+                                                            "defaultSpeed":  1.5,
+                                                            "externalPlayerLabel":  "Android Player",
+                                                            "externalPlayerPackage":  "zangetsu.android.player",
+                                                            "playerEngineMigratedV2":  true,
+                                                            "preferredSubtitleLang":  "en",
+                                                            "subtitleScale":  1.55,
+                                                            "videoShaderStyle":  "a"
+                                                        },
+                                     "app_prefs":  {
+                                                       "homeCatalogueMode":  "source",
+                                                       "homeCatalogueSourceId.anime":  "cs:StreamPlay",
+                                                       "onboarded":  true
+                                                   },
+                                     "search_prefs":  {
+
+                                                      },
+                                     "title_prefs":  {
+                                                         "cs:StreamPlay::{\"id\":5920,\"type\":\"tv\",\"aniId\":null,\"malId\":null}":  {
+                                                                                                                                            "subtitleChoice":  "en",
+                                                                                                                                            "speed":  1.5
+                                                                                                                                        },
+                                                         "tmdb-pencari::tmdb://tv/5920":  {
+                                                                                              "sourceLabel":  "PencariMovie Direct\n10bit"
+                                                                                          },
+                                                         "zm::zm://movie/tmdb:1300968":  {
+                                                                                             "subtitleChoice":  "en"
+                                                                                         }
+                                                     },
+                                     "reader_prefs":  {
+
+                                                      },
+                                     "theme_prefs":  {
+
+                                                     },
+                                     "nav_prefs":  {
+
+                                                   },
+                                     "search_view_prefs":  {
+
+                                                           },
+                                     "ui_prefs":  {
+
+                                                  },
+                                     "privacy_prefs":  {
+
+                                                       },
+                                     "novel_lang_prefs":  {
+
+                                                          },
+                                     "locale_prefs":  {
+
+                                                      },
+                                     "zmode_prefs":  {
+                                                         "streamKind":  "movie"
+                                                     },
+                                     "source_domain_overrides":  {
+
+                                                                 },
+                                     "zmode_source":  {
+
+                                                      },
+                                     "metadata_provider":  {
+
+                                                           },
+                                     "app_font_prefs":  {
+
+                                                        },
+                                     "home_rows_prefs":  {
+
+                                                         },
+                                     "streaming_prefs":  {
+
+                                                         }
+                                 }
                 }
 }
