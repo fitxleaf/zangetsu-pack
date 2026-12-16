@@ -10,6 +10,9 @@ Pakej pemasangan ringkas berasaskan **APK rasmi Zangetsu** (`Spyou/Zangetsu`) de
 ## Rujukan Komuniti
 - [Zangetsu Guide, Repos & Sources (r/animeapp)](https://www.reddit.com/r/animeapp/comments/1xf0fkp/zangetsu_guide_repos_sources/)
 
+## Penafian (Disclaimer)
+Halaman dan konfigurasi ini disediakan sekadar perkongsian peribadi dengan menghimpunkan pautan serta sumber terbuka yang memang tersedia secara awam di internet. Tiada sebarang fail media atau video dihoskan di sini. Penggunaan aplikasi serta sumber pihak ketiga adalah atas budi bicara pengguna sendiri, dan pemilik repo ini tidak bertanggungjawab atas sebarang kesulitan, gangguan, atau isu yang timbul pada masa hadapan.
+
 ## Cara Guna & Hoskan (Untuk Pemilik)
 1. Cipta repo GitHub awam bernama **`zangetsu-pack`** di bawah akaun **`fitxleaf`** dan muat naik semua fail dalam folder ini ke branch `main`.
 2. Aktifkan **GitHub Pages** (branch `main`, root `/`) atau *deploy* folder ini ke **Cloudflare Workers Static Assets** / **Cloudflare Pages**.
