@@ -313,16 +313,6 @@
                         "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/plutotv.png"
                     },
                     {
-                        "id":  "netmirror",
-                        "name":  "NetMirror",
-                        "version":  "1.0.1",
-                        "type":  "movie",
-                        "lang":  "en",
-                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/netmirror.js",
-                        "nsfw":  false,
-                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/netmirror.png"
-                    },
-                    {
                         "id":  "vidfast",
                         "name":  "VidFast",
                         "version":  "1.0.1",
@@ -503,16 +493,6 @@
                         "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/nineanime.png"
                     },
                     {
-                        "id":  "vidspark",
-                        "name":  "VidSpark",
-                        "version":  "1.0.0",
-                        "type":  "movie",
-                        "lang":  "en",
-                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidspark.js",
-                        "nsfw":  false,
-                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidspark.png"
-                    },
-                    {
                         "id":  "wcoflix",
                         "name":  "WcoFlix",
                         "version":  "1.0.0",
@@ -589,15 +569,6 @@
                         "type":  "movie",
                         "lang":  "en",
                         "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/myasiantv.js",
-                        "nsfw":  false
-                    },
-                    {
-                        "id":  "loc",
-                        "name":  "Library of Congress",
-                        "version":  "1.0.0",
-                        "type":  "movie",
-                        "lang":  "en",
-                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/loc.js",
                         "nsfw":  false
                     },
                     {
@@ -715,16 +686,6 @@
                         "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/cineverse.js",
                         "nsfw":  false,
                         "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/cineverse.png"
-                    },
-                    {
-                        "id":  "publicdomainmovie",
-                        "name":  "Public Domain Movies",
-                        "version":  "1.0.0",
-                        "type":  "movie",
-                        "lang":  "en",
-                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/publicdomainmovie.js",
-                        "nsfw":  false,
-                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/publicdomainmovie.png"
                     },
                     {
                         "id":  "fawesome",

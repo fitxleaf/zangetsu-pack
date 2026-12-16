@@ -391,14 +391,6 @@
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/plutotv.png"
                                                       },
                                                       {
-                                                          "name":  "netmirror",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/netmirror.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "NetMirror",
-                                                          "version":  "1.0.1",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/netmirror.png"
-                                                      },
-                                                      {
                                                           "name":  "vidfast",
                                                           "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidfast.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
@@ -543,14 +535,6 @@
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/nineanime.png"
                                                       },
                                                       {
-                                                          "name":  "vidspark",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidspark.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "VidSpark",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidspark.png"
-                                                      },
-                                                      {
                                                           "name":  "wcoflix",
                                                           "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wcoflix.js",
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
@@ -612,14 +596,6 @@
                                                           "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
                                                           "displayName":  "MyAsianTV",
                                                           "version":  "1.0.1",
-                                                          "logoUrl":  ""
-                                                      },
-                                                      {
-                                                          "name":  "loc",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/loc.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Library of Congress",
-                                                          "version":  "1.0.0",
                                                           "logoUrl":  ""
                                                       },
                                                       {
@@ -717,14 +693,6 @@
                                                           "displayName":  "Cineverse",
                                                           "version":  "1.0.0",
                                                           "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/cineverse.png"
-                                                      },
-                                                      {
-                                                          "name":  "publicdomainmovie",
-                                                          "url":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/publicdomainmovie.js",
-                                                          "originRepoUrl":  "https://raw.githubusercontent.com/fitxleaf/zangetsu-pack/main/sources/index.json",
-                                                          "displayName":  "Public Domain Movies",
-                                                          "version":  "1.0.0",
-                                                          "logoUrl":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/publicdomainmovie.png"
                                                       },
                                                       {
                                                           "name":  "fawesome",
