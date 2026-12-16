@@ -1,66 +1,1029 @@
 {
-  "name": "Zangetsu Curated Pack",
-  "description": "Senarai sumber filem, siri dan anime pilihan yang ditapis untuk keluarga & rakan.",
-  "sources": [
-    {
-      "id": "fourkhdhub",
-      "name": "4K HDHub",
-      "version": "1.0.8",
-      "type": "movie",
-      "lang": "en",
-      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/fourkhdhub.js",
-      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/fourkhdhub.png",
-      "nsfw": false
-    },
-    {
-      "id": "uhdmovies",
-      "name": "UHD Movies",
-      "version": "1.0.4",
-      "type": "movie",
-      "lang": "en",
-      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/uhdmovies.js",
-      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/uhdmovies.png",
-      "nsfw": false
-    },
-    {
-      "id": "hdhub4u",
-      "name": "HDHub4u",
-      "version": "1.2.5",
-      "type": "movie",
-      "lang": "en",
-      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hdhub4u.js",
-      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hdhub4u.png",
-      "nsfw": false
-    },
-    {
-      "id": "hianime",
-      "name": "HiAnime",
-      "version": "1.2.2",
-      "type": "anime",
-      "lang": "en",
-      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hianime.js",
-      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hianime.png",
-      "nsfw": false
-    },
-    {
-      "id": "anikoto",
-      "name": "AniKoto",
-      "version": "1.0.9",
-      "type": "anime",
-      "lang": "en",
-      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/anikoto.js",
-      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/anikoto.png",
-      "nsfw": false
-    },
-    {
-      "id": "kartoons",
-      "name": "Kartoons",
-      "version": "1.0.7",
-      "type": "anime",
-      "lang": "en",
-      "file": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/kartoons.js",
-      "logo": "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/kartoons.png",
-      "nsfw": false
-    }
-  ]
+    "name":  "Zangetsu Curated Pack (EN + JP Anime)",
+    "description":  "Gabungan sumber EN dan Anime (Japan Dub/Sub) yang ditapis daripada semua repo zangetsu.online.",
+    "sources":  [
+                    {
+                        "id":  "anikoto",
+                        "name":  "AniKoto",
+                        "version":  "1.0.9",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/anikoto.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/anikoto.png"
+                    },
+                    {
+                        "id":  "fourkhdhub",
+                        "name":  "4K HDHub",
+                        "version":  "1.0.8",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/fourkhdhub.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/fourkhdhub.png"
+                    },
+                    {
+                        "id":  "uhdmovies",
+                        "name":  "UHD Movies",
+                        "version":  "1.0.4",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/uhdmovies.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/uhdmovies.png"
+                    },
+                    {
+                        "id":  "hdhub4u",
+                        "name":  "HDHub4u",
+                        "version":  "1.2.5",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hdhub4u.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hdhub4u.png"
+                    },
+                    {
+                        "id":  "hianime",
+                        "name":  "HiAnime",
+                        "version":  "1.2.2",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/hianime.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/hianime.png"
+                    },
+                    {
+                        "id":  "kartoons",
+                        "name":  "Kartoons",
+                        "version":  "1.0.7",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/providers/kartoons.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyou/zangetsu-providers/main/icons/kartoons.png"
+                    },
+                    {
+                        "id":  "animesuge",
+                        "name":  "AnimeSuge",
+                        "version":  "1.0.3",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animesuge.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animesuge.cz"
+                    },
+                    {
+                        "id":  "animeparadise",
+                        "name":  "AnimeParadise",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animeparadise.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animeparadise.moe"
+                    },
+                    {
+                        "id":  "anv",
+                        "name":  "AnV",
+                        "version":  "1.0.4",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anv.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anv.to"
+                    },
+                    {
+                        "id":  "miruro",
+                        "name":  "Miruro",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/miruro.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=miruro.to"
+                    },
+                    {
+                        "id":  "anichan",
+                        "name":  "AniChan",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anichan.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anichan.to"
+                    },
+                    {
+                        "id":  "serenity-animekai",
+                        "name":  "AnimeKai (Unoriginal)",
+                        "version":  "0.2.9",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/serenity-animekai.js",
+                        "nsfw":  false,
+                        "logo":  "https://animekaitv.to/favicon.ico"
+                    },
+                    {
+                        "id":  "serenity-aniwave",
+                        "name":  "AniWave (Unoriginal)",
+                        "version":  "0.2.9",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/serenity-aniwave.js",
+                        "nsfw":  false,
+                        "logo":  "https://animewave.to/favicon.ico"
+                    },
+                    {
+                        "id":  "megaplay",
+                        "name":  "MegaPlay",
+                        "version":  "1.0.3",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/megaplay.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/150.png"
+                    },
+                    {
+                        "id":  "mmani",
+                        "name":  "MMani",
+                        "version":  "1.0.2",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/mmani.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=mmani.com"
+                    },
+                    {
+                        "id":  "anizone",
+                        "name":  "AniZone",
+                        "version":  "1.0.3",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/anizone.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=anizone.to"
+                    },
+                    {
+                        "id":  "zenkaii",
+                        "name":  "Zenkai Player",
+                        "version":  "1.4.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/zenkaii.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=zenkaii.pages.dev"
+                    },
+                    {
+                        "id":  "animeonsen",
+                        "name":  "AnimeOnsen",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animeonsen.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animeonsen.xyz"
+                    },
+                    {
+                        "id":  "animegg",
+                        "name":  "AnimeGG",
+                        "version":  "1.0.2",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/animegg.js",
+                        "nsfw":  false,
+                        "logo":  "https://www.google.com/s2/favicons?sz=256\u0026domain=animegg.org"
+                    },
+                    {
+                        "id":  "cinestream",
+                        "name":  "CineStream",
+                        "version":  "1.2.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/MewtwoOP1/Zangetsu-repo/main/providers/cinestream.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/SaurabhKaperwan/CSX/master/CineStream/icon.png"
+                    },
+                    {
+                        "id":  "torastream",
+                        "name":  "ToraStream",
+                        "version":  "1.0.3",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/torastream.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/torastream.png"
+                    },
+                    {
+                        "id":  "anikage",
+                        "name":  "Anikage",
+                        "version":  "1.0.6",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/anikage.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/anikage.png"
+                    },
+                    {
+                        "id":  "internetarchive",
+                        "name":  "Internet Archive",
+                        "version":  "1.0.4",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/internetarchive.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/internetarchive.png"
+                    },
+                    {
+                        "id":  "filmzie",
+                        "name":  "Filmzie",
+                        "version":  "1.0.3",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/filmzie.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/filmzie.png"
+                    },
+                    {
+                        "id":  "peertube",
+                        "name":  "PeerTube Films",
+                        "version":  "1.0.3",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/peertube.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/peertube.png"
+                    },
+                    {
+                        "id":  "wikimedia",
+                        "name":  "Wikimedia Films",
+                        "version":  "1.0.3",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wikimedia.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wikimedia.png"
+                    },
+                    {
+                        "id":  "thenkiri",
+                        "name":  "TheNkiri",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/thenkiri.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/thenkiri.png"
+                    },
+                    {
+                        "id":  "supercartoons",
+                        "name":  "SuperCartoons",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/supercartoons.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/supercartoons.png"
+                    },
+                    {
+                        "id":  "animex",
+                        "name":  "AnimeX",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/animex.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/animex.png"
+                    },
+                    {
+                        "id":  "artetv",
+                        "name":  "ARTE TV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/artetv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/artetv.png"
+                    },
+                    {
+                        "id":  "plutotv",
+                        "name":  "Pluto TV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/plutotv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/plutotv.png"
+                    },
+                    {
+                        "id":  "netmirror",
+                        "name":  "NetMirror",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/netmirror.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/netmirror.png"
+                    },
+                    {
+                        "id":  "vidfast",
+                        "name":  "VidFast",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidfast.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidfast.png"
+                    },
+                    {
+                        "id":  "kisskh",
+                        "name":  "KissKH",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/kisskh.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/kisskh.png"
+                    },
+                    {
+                        "id":  "orphanedfilms",
+                        "name":  "Orphaned Films",
+                        "version":  "1.0.3",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/orphanedfilms.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/orphanedfilms.png"
+                    },
+                    {
+                        "id":  "toonstream",
+                        "name":  "ToonStream",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/toonstream.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/toonstream.png"
+                    },
+                    {
+                        "id":  "classiccartoons",
+                        "name":  "Classic Cartoons",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/classiccartoons.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/classiccartoons.png"
+                    },
+                    {
+                        "id":  "classictv",
+                        "name":  "Classic TV Vault",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/classictv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/classictv.png"
+                    },
+                    {
+                        "id":  "tgcloud",
+                        "name":  "TG Cloud",
+                        "version":  "2.1.2",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/tgcloud.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/tgcloud.png"
+                    },
+                    {
+                        "id":  "yts",
+                        "name":  "YTS",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/yts.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/yts.png"
+                    },
+                    {
+                        "id":  "archiveanime",
+                        "name":  "Archive Anime",
+                        "version":  "1.0.1",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/archiveanime.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/archiveanime.png"
+                    },
+                    {
+                        "id":  "vidzee",
+                        "name":  "VidZee",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidzee.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidzee.png"
+                    },
+                    {
+                        "id":  "subsplease",
+                        "name":  "SubsPlease",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/subsplease.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/subsplease.png"
+                    },
+                    {
+                        "id":  "moviesda",
+                        "name":  "MoviesDa",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/moviesda.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/moviesda.png"
+                    },
+                    {
+                        "id":  "odysee",
+                        "name":  "Odysee",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/odysee.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/odysee.png"
+                    },
+                    {
+                        "id":  "comedytv",
+                        "name":  "Comedy Live TV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/comedytv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/comedytv.png"
+                    },
+                    {
+                        "id":  "anilibria",
+                        "name":  "AniLibria",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/anilibria.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/anilibria.png"
+                    },
+                    {
+                        "id":  "ted",
+                        "name":  "TED Talks",
+                        "version":  "1.0.2",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/ted.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/ted.png"
+                    },
+                    {
+                        "id":  "nasa",
+                        "name":  "NASA Video Library",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/nasa.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/nasa.png"
+                    },
+                    {
+                        "id":  "nineanime",
+                        "name":  "9Anime",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/nineanime.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/nineanime.png"
+                    },
+                    {
+                        "id":  "vidspark",
+                        "name":  "VidSpark",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/vidspark.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/vidspark.png"
+                    },
+                    {
+                        "id":  "wcoflix",
+                        "name":  "WcoFlix",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wcoflix.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wcoflix.png"
+                    },
+                    {
+                        "id":  "hindianime",
+                        "name":  "HindiAnime",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/hindianime.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/hindianime.png"
+                    },
+                    {
+                        "id":  "redbulltv",
+                        "name":  "Red Bull TV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/redbulltv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/redbulltv.png"
+                    },
+                    {
+                        "id":  "av1please",
+                        "name":  "AV1Please",
+                        "version":  "1.0.3",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/av1please.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/av1please.png"
+                    },
+                    {
+                        "id":  "dramacool",
+                        "name":  "Dramacool",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/dramacool.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/dramacool.png"
+                    },
+                    {
+                        "id":  "moviesjoy",
+                        "name":  "MoviesJoy",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/moviesjoy.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/moviesjoy.png"
+                    },
+                    {
+                        "id":  "prelinger",
+                        "name":  "Prelinger Archives",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/prelinger.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/prelinger.png"
+                    },
+                    {
+                        "id":  "silentfilms",
+                        "name":  "Silent Films",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/silentfilms.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/silentfilms.png"
+                    },
+                    {
+                        "id":  "myasiantv",
+                        "name":  "MyAsianTV",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/myasiantv.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "loc",
+                        "name":  "Library of Congress",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/loc.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "animetsu",
+                        "name":  "Animetsu",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/animetsu.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "multimovies",
+                        "name":  "MultiMovies",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/multimovies.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "gogoanime",
+                        "name":  "GoGoAnime",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/gogoanime.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "nhkworld",
+                        "name":  "NHK World",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/nhkworld.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "lookmovie2",
+                        "name":  "LookMovie2",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/lookmovie2.js",
+                        "nsfw":  false
+                    },
+                    {
+                        "id":  "asiancrush",
+                        "name":  "AsianCrush",
+                        "version":  "1.0.1",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/asiancrush.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/asiancrush.png"
+                    },
+                    {
+                        "id":  "midnightpulp",
+                        "name":  "Midnight Pulp",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/midnightpulp.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/midnightpulp.png"
+                    },
+                    {
+                        "id":  "screambox",
+                        "name":  "Screambox",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/screambox.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/screambox.png"
+                    },
+                    {
+                        "id":  "dovechannel",
+                        "name":  "Dove Channel",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/dovechannel.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/dovechannel.png"
+                    },
+                    {
+                        "id":  "docurama",
+                        "name":  "Docurama",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/docurama.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/docurama.png"
+                    },
+                    {
+                        "id":  "fandor",
+                        "name":  "Fandor",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/fandor.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/fandor.png"
+                    },
+                    {
+                        "id":  "einthusan",
+                        "name":  "Einthusan",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/einthusan.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/einthusan.png"
+                    },
+                    {
+                        "id":  "cineverse",
+                        "name":  "Cineverse",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/cineverse.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/cineverse.png"
+                    },
+                    {
+                        "id":  "publicdomainmovie",
+                        "name":  "Public Domain Movies",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/publicdomainmovie.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/publicdomainmovie.png"
+                    },
+                    {
+                        "id":  "fawesome",
+                        "name":  "Fawesome",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/fawesome.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/fawesome.png"
+                    },
+                    {
+                        "id":  "fawesomekids",
+                        "name":  "Fawesome Kids",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/fawesomekids.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/fawesomekids.png"
+                    },
+                    {
+                        "id":  "bobross",
+                        "name":  "Bob Ross",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/bobross.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/bobross.png"
+                    },
+                    {
+                        "id":  "elrey",
+                        "name":  "El Rey",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/elrey.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/elrey.png"
+                    },
+                    {
+                        "id":  "qttv",
+                        "name":  "QTTV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/qttv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/qttv.png"
+                    },
+                    {
+                        "id":  "xumo",
+                        "name":  "Xumo Play",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/xumo.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/xumo.png"
+                    },
+                    {
+                        "id":  "rokuchannel",
+                        "name":  "The Roku Channel",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/rokuchannel.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/rokuchannel.png"
+                    },
+                    {
+                        "id":  "popcornflix",
+                        "name":  "Popcornflix",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/popcornflix.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/popcornflix.png"
+                    },
+                    {
+                        "id":  "bilibilitv",
+                        "name":  "Bilibili TV",
+                        "version":  "1.0.0",
+                        "type":  "anime",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/bilibilitv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/bilibilitv.png"
+                    },
+                    {
+                        "id":  "rarefilmm",
+                        "name":  "Rarefilmm",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/rarefilmm.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/rarefilmm.png"
+                    },
+                    {
+                        "id":  "plex",
+                        "name":  "Plex",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/plex.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/plex.png"
+                    },
+                    {
+                        "id":  "ondemandkorea",
+                        "name":  "OnDemandKorea",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/ondemandkorea.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/ondemandkorea.png"
+                    },
+                    {
+                        "id":  "samsungtvplus",
+                        "name":  "Samsung TV Plus",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/samsungtvplus.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/samsungtvplus.png"
+                    },
+                    {
+                        "id":  "haystacknews",
+                        "name":  "Haystack News",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/haystacknews.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/haystacknews.png"
+                    },
+                    {
+                        "id":  "localnow",
+                        "name":  "LocalNow",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/localnow.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/localnow.png"
+                    },
+                    {
+                        "id":  "runtime",
+                        "name":  "Runtime",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/runtime.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/runtime.png"
+                    },
+                    {
+                        "id":  "watchfreeplus",
+                        "name":  "VIZIO WatchFree+",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/watchfreeplus.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/watchfreeplus.png"
+                    },
+                    {
+                        "id":  "lgchannels",
+                        "name":  "LG Channels",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/lgchannels.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/lgchannels.png"
+                    },
+                    {
+                        "id":  "zeam",
+                        "name":  "Zeam",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/zeam.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/zeam.png"
+                    },
+                    {
+                        "id":  "stirr",
+                        "name":  "STIRR",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/stirr.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/stirr.png"
+                    },
+                    {
+                        "id":  "byutv",
+                        "name":  "BYUtv",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/byutv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/byutv.png"
+                    },
+                    {
+                        "id":  "revry",
+                        "name":  "Revry",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/revry.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/revry.png"
+                    },
+                    {
+                        "id":  "pbskids",
+                        "name":  "PBS KIDS",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/pbskids.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/pbskids.png"
+                    },
+                    {
+                        "id":  "shouttv",
+                        "name":  "Shout! TV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/shouttv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/shouttv.png"
+                    },
+                    {
+                        "id":  "afrolandtv",
+                        "name":  "AfroLandTV",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/afrolandtv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/afrolandtv.png"
+                    },
+                    {
+                        "id":  "toongoggles",
+                        "name":  "Toon Goggles",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/toongoggles.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/toongoggles.png"
+                    },
+                    {
+                        "id":  "wedotv",
+                        "name":  "wedotv",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/wedotv.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/wedotv.png"
+                    },
+                    {
+                        "id":  "kartoonchannel",
+                        "name":  "Kartoon Channel",
+                        "version":  "1.0.0",
+                        "type":  "movie",
+                        "lang":  "en",
+                        "file":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/providers/kartoonchannel.js",
+                        "nsfw":  false,
+                        "logo":  "https://raw.githubusercontent.com/Spyhell/zangetsu-experiment-repo/main/icons/kartoonchannel.png"
+                    }
+                ]
 }
