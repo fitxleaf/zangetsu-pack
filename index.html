@@ -139,6 +139,14 @@
         1B. APK Android TV
         <span class="small">Google TV / Android Box</span>
       </a>
+      <a class="btn" id="ipa-ios" href="https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6%2B23704-iOS.ipa">
+        1C. IPA iPhone / iPad
+        <span class="small">Sideload (SideStore / AltStore)</span>
+      </a>
+      <a class="btn" id="ipa-tvos" href="https://github.com/Spyou/Zangetsu/releases/download/v2.3.8.1/Zangetsu-v2.3.6%2B23704-apple-tv.ipa">
+        1D. IPA Apple TV
+        <span class="small">Sideload tvOS (.ipa)</span>
+      </a>
       <a class="btn backup btn-full" id="backup-file" href="./backup/zangetsu-backup.json" download="zangetsu-backup.json">
         2. Muat Turun Fail Backup (Konfigurasi Siap)
         <span class="small">zangetsu-backup.json — Sumber Filem, Siri &amp; Anime</span>
@@ -170,6 +178,16 @@
       </ol>
       <p class="note"><strong>Tip:</strong> Tekan butang bulat <code>≡</code> di penjuru bawah kanan untuk tukar antara mod <strong>Anime</strong> dan <strong>Movie/TV</strong>. Jika ada sumber disekat ISP, buka <strong>Privacy &amp; advanced → DNS → Cloudflare</strong>.</p>
     </section>
+
+    <section class="steps">
+      <h2>Panduan iPhone / iPad &amp; Apple TV (iOS / tvOS)</h2>
+      <ol>
+        <li><strong>Pasang App:</strong> Jika slot <strong>TestFlight</strong> rasmi pembangun dibuka, guna TestFlight (kemas kini automatik). Jika tiada, muat turun <strong>1C</strong> (iPhone/iPad) atau <strong>1D</strong> (Apple TV) dan pasang guna <strong>SideStore / AltStore / Sideloadly</strong>.</li>
+        <li><strong>Muat Turun Konfigurasi:</strong> Di iPhone/iPad (Safari), tekan butang hijau <strong>2. Muat Turun Fail Backup</strong> untuk simpan <code>zangetsu-backup.json</code> ke aplikasi <strong>Files</strong> (folder <em>Downloads</em>).</li>
+        <li><strong>Restore Backup:</strong> Buka <strong>Zangetsu</strong> → <strong>Profile</strong> → <strong>Settings</strong> → <strong>Privacy &amp; advanced</strong> → <strong>Backup &amp; Restore</strong> → <strong>Restore from a file</strong> → pilih <code>zangetsu-backup.json</code>.</li>
+      </ol>
+      <p class="note"><strong>Nota iOS / Apple TV:</strong> Apple tidak membenarkan plugin Android (CloudStream / Mihon), jadi di iOS hanya <strong>12 sumber JS</strong> Zangetsu yang akan aktif secara automatik.</p>
+    </section>
   </main>
 
   <script>
@@ -183,11 +201,15 @@
 
         const universal = data.assets.find(a => a.name.includes('universal.apk'));
         const tv = data.assets.find(a => a.name.includes('-tv.apk'));
+        const ios = data.assets.find(a => a.name.toLowerCase().includes('ios.ipa'));
+        const tvos = data.assets.find(a => a.name.toLowerCase().includes('apple-tv.ipa'));
         const badge = document.getElementById('version-badge');
 
         if (badge) badge.textContent = `Zangetsu Rasmi: ${data.tag_name}`;
         if (universal) document.getElementById('apk-phone').href = universal.browser_download_url;
         if (tv) document.getElementById('apk-tv').href = tv.browser_download_url;
+        if (ios) document.getElementById('ipa-ios').href = ios.browser_download_url;
+        if (tvos) document.getElementById('ipa-tvos').href = tvos.browser_download_url;
       } catch (_) {
         // Kekalkan pautan fallback v2.3.8.1 jika gagal capai API GitHub
       }
