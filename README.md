@@ -1,11 +1,11 @@
 # Zangetsu Curated Pack (`zangetsu-pack`)
 
-Pakej pemasangan ringkas berasaskan **APK rasmi Zangetsu** (`Spyou/Zangetsu`) dengan senarai sumber (*sources*) yang telah ditapis dan fail *backup* siap guna untuk **Telefon Android** dan **Android TV / Google TV**.
+Pakej pemasangan ringkas berasaskan **rilis rasmi Zangetsu** (`Spyou/Zangetsu`) dengan senarai sumber (*sources*) yang telah ditapis dan fail *backup* siap guna untuk **Telefon Android**, **Android TV / Google TV**, **iPhone / iPad**, dan **Apple TV**.
 
 ## Struktur Fail
-- `index.html` — Halaman muat turun mesra telefon & alat kawalan jauh Android TV (*D-pad*).
-- `sources/index.json` — Manifest *JS providers* pilihan (4K HDHub, UHD Movies, HDHub4u, HiAnime, AniKoto, Kartoons).
-- `backup/zangetsu-backup.json` — Fail *backup* Zangetsu v1 bersih (tanpa data peribadi) yang memautkan `sources/index.json`, repo CloudStream Phisher, serta memasang 6 *JS providers* teras dan 5 *plugin* CloudStream aktif (`StreamPlay`, `SuperStream`, `MovieBoxProvider`, `AnimePahe`, `Anichi`) secara automatik semasa *Restore*.
+- `index.html` — Halaman muat turun mesra telefon, TV (*D-pad*), dan iOS/tvOS lengkap dengan panduan *step-by-step* serta kata laluan *addon*.
+- `sources/index.json` — Manifest **97 sumber JS** terkurasi (`EN` & Anime *Japan Dub/Sub* sahaja, bebas NSFW dan domain mati).
+- `backup/zangetsu-backup.json` — Fail *backup* Zangetsu v1 bersih (tanpa data peribadi) yang memautkan **8 repositori** (`4` JS, `2` CloudStream, `1` Aniyomi, `1` Mihon, `1` LNReader), pra-pasang **22 sumber paling stabil** (`12` JS, `6` CloudStream, `4` Mihon), serta *addon* Stremio `OpenSubtitles v3` (kata laluan: `12345678`).
 
 ## Rujukan Komuniti
 - [Zangetsu Guide, Repos & Sources (r/animeapp)](https://www.reddit.com/r/animeapp/comments/1xf0fkp/zangetsu_guide_repos_sources/)
